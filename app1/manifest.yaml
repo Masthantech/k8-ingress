@@ -48,12 +48,12 @@ apiVersion: networking.k8s.io/v1
 kind: Ingress
 metadata:
   name: app1 
-annotations: 
-  alb.ingress.kubernetes.io/target-type: ip 
-  alb.ingress.kubernetes.io/listen-ports: '[{"HTTPS": 443}]' 
-  alb.ingress.kubernetes.io/certificate-arn: arn:aws:acm:us-east-1:396913713619:certificate/0f3b39cd-1552-4a23-b4e0-a294f5e1d755
-  alb.ingress.kubernetes.io/scheme: internet-facing 
-  alb.ingress.kubernetes.io/group.name: khizar
+  annotations: 
+    alb.ingress.kubernetes.io/target-type: ip 
+    alb.ingress.kubernetes.io/listen-ports: '[{"HTTPS": 443}]' 
+    alb.ingress.kubernetes.io/certificate-arn: arn:aws:acm:us-east-1:396913713619:certificate/0f3b39cd-1552-4a23-b4e0-a294f5e1d755
+    alb.ingress.kubernetes.io/scheme: internet-facing 
+    alb.ingress.kubernetes.io/group.name: khizar
 spec:
   ingressClassName: alb
   rules:
