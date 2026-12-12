@@ -5,20 +5,20 @@ metadata:
   labels: 
     purpose: ingress 
     project: roboshop 
-    tier: app 
+    tier: app2 
 spec: 
   replicas: 2 
   selector: 
     matchLabels: 
       purpose: ingress 
       project: roboshop 
-      tier: app 
+      tier: app2
   template: 
     metadata: 
       labels:
         purpose: ingress 
         project: roboshop 
-        tier: app 
+        tier: app2 
     spec: 
       containers: 
       - name: app2 
@@ -32,12 +32,12 @@ metadata:
   labels: 
     purpose: ingress 
     project: roboshop 
-    tier: app
+    tier: app2
 spec: 
   selector: 
     purpose: ingress 
     project: roboshop 
-    tier: app 
+    tier: app2 
   ports: 
   - protocol: TCP 
     port: 80 
