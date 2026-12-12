@@ -55,7 +55,7 @@ annotations:
   alb.ingress.kubernetes.io/scheme: internet-facing 
   alb.ingress.kubernetes.io/group.name: khizar
 spec:
-  storageClassName: alb
+  ingressClassName: alb
   rules:
   - host: "app1.shaik.fun"
     http:
